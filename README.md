@@ -11,10 +11,10 @@ A dog's one-line Yelp review for [make.fun](https://make.fun/bounty/u-namduong-d
 ## Run it
 
 ```sh
-python3 main.py
+node main.ts
 ```
 
-Prints exactly one line, deterministically. No arguments, no network, no dependencies — Python 3 only.
+Prints exactly one line, deterministically. No arguments, no network, no dependencies — Node 22 only (plain JavaScript in a `.ts` file, no TypeScript-only syntax).
 
 ## Why the floor?
 
