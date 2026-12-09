@@ -14,7 +14,7 @@ A dog's one-line Yelp review for [make.fun](https://make.fun/bounty/u-namduong-d
 node main.ts
 ```
 
-Prints exactly one line, deterministically. No arguments, no network, no dependencies — Node 22 only (plain JavaScript in a `.ts` file, no TypeScript-only syntax).
+Prints exactly one line, deterministically, and writes the same line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (`/output/entry.txt` under the grader — the file the judge compares). No arguments, no network, no dependencies — Node 22 only (plain JavaScript in a `.ts` file, no TypeScript-only syntax).
 
 ## Why the floor?
 
