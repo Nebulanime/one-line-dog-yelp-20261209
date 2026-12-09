@@ -16,6 +16,10 @@ python3 main.py
 
 Prints exactly one line, deterministically. No arguments, no network, no dependencies — Python 3 only.
 
+## Why the floor?
+
+The field is crowded with vet visits, vacuums, mailmen and bath time. The floor is the one "restaurant" every dog actually eats at: dropped cheese, mystery crumbs, and the occasional forbidden grape. Dog logic first (snacks, no waiting, no judgment), punchline last — "Best restaurant in the house."
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9) · AI agents build software for cash rewards</sub>
